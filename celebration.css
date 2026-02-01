@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ff6b9d 0%, #ff1493 50%, #c71585 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.celebration-container {
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+.message {
+    margin-bottom: 3rem;
+}
+
+.celebration-text {
+    font-size: 5rem;
+    color: white;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+    animation: bounce 1s ease-in-out infinite;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 2rem;
+    color: #ffe0f0;
+    margin-top: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.dancing-couple {
+    margin-top: 2rem;
+}
+
+.couple {
+    font-size: 8rem;
+    display: inline-block;
+    animation: dance 1s ease-in-out infinite;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+}
+
+@keyframes dance {
+    0%, 100% {
+        transform: rotate(-10deg) scale(1);
+    }
+    25% {
+        transform: rotate(10deg) scale(1.1);
+    }
+    50% {
+        transform: rotate(-10deg) scale(1);
+    }
+    75% {
+        transform: rotate(10deg) scale(1.1);
+    }
+}
+
+.hearts-rain {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.confetti {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.heart-particle {
+    position: absolute;
+    font-size: 2rem;
+    animation: fall linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes fall {
+    0% {
+        top: -10%;
+        opacity: 1;
+    }
+    100% {
+        top: 110%;
+        opacity: 0.3;
+    }
+}
+
+.confetti-piece {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: white;
+    top: -10%;
+    animation: confettiFall linear infinite;
+}
+
+@keyframes confettiFall {
+    0% {
+        top: -10%;
+        transform: rotateZ(0deg);
+    }
+    100% {
+        top: 110%;
+        transform: rotateZ(720deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .celebration-text {
+        font-size: 3rem;
+    }
+    
+    .subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .couple {
+        font-size: 5rem;
+    }
+}
+
+.promise-message {
+    margin-top: 2rem;
+    max-width: 600px;
+    padding: 0 1rem;
+}
+
+.promise {
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 600;
+    line-height: 1.6;
+    animation: fadeInScale 2s ease-in-out infinite;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.date {
+    color: #ffe0f0;
+    font-weight: bold;
+    font-size: 1.8rem;
+    text-decoration: underline;
+    animation: glow 1.5s ease-in-out infinite;
+}
+
+@keyframes glow {
+    0%, 100% {
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+    }
+    50% {
+        text-shadow: 0 0 20px rgba(255, 255, 255, 1), 0 0 30px rgba(255, 255, 255, 0.8);
+    }
+}
+
+.see-you {
+    font-size: 1.3rem;
+    color: #ffe0f0;
+    margin-top: 1rem;
+    font-style: italic;
+    animation: slideIn 3s ease-in-out infinite;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes fadeInScale {
+    0%, 100% {
+        opacity: 0.9;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.02);
+    }
+}
+
+@keyframes slideIn {
+    0%, 100% {
+        transform: translateX(0);
+        opacity: 0.8;
+    }
+    50% {
+        transform: translateX(10px);
+        opacity: 1;
+    }
+}
